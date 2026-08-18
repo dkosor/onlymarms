@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dkosor.github.io/onlymarms/sitemap.xml
