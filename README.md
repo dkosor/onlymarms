@@ -4,7 +4,7 @@ An independent, **unaffiliated** fan-made landing page for $ONLYMARMS — the So
 funds the yellow-bellied marmot study run by the M.A.D. lab at the Rocky Mountain Biological
 Laboratory, continuously since 1962.
 
-**Live:** https://dkosor.github.io/onlymarms/
+**Live:** https://coolingloop.github.io/onlymarms/
 
 ## Attribution
 

@@ -28,7 +28,7 @@ src = src.replace('<img class="tp" src="img/', '<img class="tp" loading="lazy" d
 src = src.replace('<img loading="lazy" decoding="async" src="img/hero.webp"', '<img fetchpriority="high" src="img/hero.webp"')
 src = re.sub(r"^<title>.*?</title>\n", "", src, count=1)
 
-URL = "https://dkosor.github.io/onlymarms/"
+URL = "https://coolingloop.github.io/onlymarms/"
 DESC = ("A 64-year study of wild marmots lost its federal funding. The internet made a Solana memecoin "
         "about it, and it out-raised the OnlyFans. Contract, receipts and how to buy.")
 head = f'''<!DOCTYPE html>
